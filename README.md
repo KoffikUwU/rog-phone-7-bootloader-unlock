@@ -163,4 +163,5 @@ python3 asus_hash.py 5c5c1001d2fb190a6a6d421fe924645b 2
 
 Once your bootloader is unlocked, check out our companion port running **Mainline Linux 7.3.6 + Arch Linux ARM + KDE Plasma Mobile 6** (144 Hz AMOLED, Adreno 740, Wi-Fi 7, Bluetooth, 4G LTE, stereo speakers, sensors, and deep sleep):
 
-👉 **[KoffikUwU/rog-phone-7-mainline-linux](https://github.com/KoffikUwU/rog-phone-7-mainline-linux)**
+👉 **[KoffikUwU/rog-phone-7-mainline-linux](https://github.com/KoffikUwU/rog-phone-7-mainline-linux)** (Arch ARM + Plasma Mobile 6 distro & `boot_a` shim)  
+👉 **[KoffikUwU/linux-asus-ai2205](https://github.com/KoffikUwU/linux-asus-ai2205)** (Mainline Linux `7.3.6` kernel source tree & DTS)
